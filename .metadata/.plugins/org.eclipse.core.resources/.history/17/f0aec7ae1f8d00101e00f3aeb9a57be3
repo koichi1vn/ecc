@@ -1,0 +1,25 @@
+/*
+ * ke2a14
+ * ブイ　スアン　フン
+ * 2025/9/9
+ * 
+ */
+import java.io.*;
+public class Jv0703 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		File file = new File("C:/2025kkEcJv-ke2a14/Jv0703.txt");
+
+        // try-with-resources で自動的に close される
+        try (BufferedWriter bw = new BufferedWriter(new FileWriter(file))) {
+            for (int i = 0; i < 5; i++) {
+                bw.write("[" + i + "]");
+                bw.newLine();
+            }
+        } catch (IOException e) {
+            System.out.println(e);
+        }
+	}
+
+}

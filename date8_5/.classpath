@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry exported="true" kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-17">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/d611"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date6_18"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date7_1"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date7_15"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date7_16"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date7_2"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date7_22"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date7_23"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date7_29"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date7_30"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date7_8"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/date7_9"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/ExceptionEnsyu"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/ExceptionEx1"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/ExceptionEx2"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/InnerClass2"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0501"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0502"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0503"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0504"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0505"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0506"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0507"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0508"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0601"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0602"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0603"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0604"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/Jv0605"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/MathEx"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/orderLinenver1"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/quanlyatm"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/quanlynhanvien"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/quanlynhanviendemo"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/quanlysach"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/quanlysanpham_quanlysanpham"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/quanlysinhvien"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/quanlytaikhoan"/>
+	<classpathentry combineaccessrules="false" kind="src" path="/ひらがな"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

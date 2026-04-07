@@ -1,0 +1,14 @@
+/*
+ * ke2a14
+ * ブイ　スアン　フン
+ * 2025/9/8
+ * 
+ */
+public class Jv0701 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println("あなたのお名前は？");
+	}
+
+}

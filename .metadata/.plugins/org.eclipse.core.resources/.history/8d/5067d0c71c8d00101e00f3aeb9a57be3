@@ -1,0 +1,26 @@
+/*
+ * ke2a14
+ * ブイ　スアン　フン
+ * 2025/9/9
+ * 
+ */
+import java.io.*;
+
+public class Jv0702 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		InputStreamReader in = new InputStreamReader(System.in);
+        BufferedReader reader = new BufferedReader(in);
+        try {
+            // 標準入力から受け取った文字列をdouble型の数値に変換します
+            String line = reader.readLine();
+            double val = Double.parseDouble(line);
+            System.out.println("入力された値の平方根は " + Math.sqrt(val));
+            reader.close();
+        } catch (IOException e) {
+            System.out.println(e);
+        }
+	}
+
+}
